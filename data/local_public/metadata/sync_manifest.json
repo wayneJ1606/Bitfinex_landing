@@ -1972,23 +1972,163 @@
     },
     {
       "relative_path": "data/local_public/market/funding_candles/2026/11/23/fBTC.csv",
-      "sha256": "93304997ed5ee0b76bf2c2263549cecc6b561a1cc66f7de31ae9f42c6db13774",
-      "size": 287
+      "sha256": "9ccd8906e39607adc5e1625aa159b5bc8e72606b1c567d51ba90591f9db96280",
+      "size": 2693
     },
     {
       "relative_path": "data/local_public/market/funding_candles/2026/11/23/fETH.csv",
-      "sha256": "34c88260baaa27c99894d47a1c4ec8d7d30b53e763ab4dce0c25c96a294ffd6c",
-      "size": 306
+      "sha256": "5fbdfd887a76e29ec8c4ebc1c176d1faf95027ad3269b5cf440c5ab098cd6dae",
+      "size": 2891
     },
     {
       "relative_path": "data/local_public/market/funding_candles/2026/11/23/fUSD.csv",
-      "sha256": "d7185ec871719633368c465e2d1daceb9167dea3bd28f547f5b4461fedddde3b",
-      "size": 317
+      "sha256": "f119b9fc12822d3213ee4c277f712008c38f30d05cf049177868f40b0974e3d0",
+      "size": 3160
     },
     {
       "relative_path": "data/local_public/market/funding_candles/2026/11/23/fUST.csv",
-      "sha256": "32b07f2e954e022ce6646850d54ece95618eae7207adc6130077f1f8e936f06f",
-      "size": 326
+      "sha256": "06dd35d22569b331cd6f89b4b44e9dd09be56947382a77215158eae802ddee52",
+      "size": 3146
+    },
+    {
+      "relative_path": "data/local_public/market/funding_candles/2026/11/24/fBTC.csv",
+      "sha256": "e976d8a6db0b0c723139235c452cec39c3bfefc223f51d16abf4500e94e635f6",
+      "size": 2666
+    },
+    {
+      "relative_path": "data/local_public/market/funding_candles/2026/11/24/fETH.csv",
+      "sha256": "7496d55a9dbbe9063d44a45fcfaad33c2f429d94a6f1b5dac89cea50cf0aa864",
+      "size": 3009
+    },
+    {
+      "relative_path": "data/local_public/market/funding_candles/2026/11/24/fUSD.csv",
+      "sha256": "e9f39397a51f17e05ab64c2ac3cdcf71fd1e6906ec268ca60d7ed303e19ea6c2",
+      "size": 3143
+    },
+    {
+      "relative_path": "data/local_public/market/funding_candles/2026/11/24/fUST.csv",
+      "sha256": "997abe808d7ef9099f41a31683c8c3b19ee82c7b361a9a4d99dd7accb52abfe8",
+      "size": 3157
+    },
+    {
+      "relative_path": "data/local_public/market/funding_candles/2026/11/25/fBTC.csv",
+      "sha256": "97873b93e57a9b7a8e48e594510cebe78cb82d7030aba1801bb8c3a224e2915e",
+      "size": 2680
+    },
+    {
+      "relative_path": "data/local_public/market/funding_candles/2026/11/25/fETH.csv",
+      "sha256": "4af78df8aff8bec6d2bd28bd17f8daaf60476cbf4b8f75d7e4af6cf3bd380d7a",
+      "size": 2762
+    },
+    {
+      "relative_path": "data/local_public/market/funding_candles/2026/11/25/fUSD.csv",
+      "sha256": "a0b42cc011858b40367513b4826df1cca221e3a84907b5b16f661a76cf04e49b",
+      "size": 3149
+    },
+    {
+      "relative_path": "data/local_public/market/funding_candles/2026/11/25/fUST.csv",
+      "sha256": "df3eacf5aa8a3f2a6bea254c6ee89ad0ef615f39f31f29a7edcda19192619793",
+      "size": 3117
+    },
+    {
+      "relative_path": "data/local_public/market/funding_candles/2026/11/26/fBTC.csv",
+      "sha256": "7d616af26f8ddd1ddedffe0343c28b8e6412f6f4a58c1cc8aeca1403d8e2a427",
+      "size": 2716
+    },
+    {
+      "relative_path": "data/local_public/market/funding_candles/2026/11/26/fETH.csv",
+      "sha256": "edf9f43e318d62c101feea0632985c9cbae2249cd3bab60f7dc34ab716e28434",
+      "size": 2856
+    },
+    {
+      "relative_path": "data/local_public/market/funding_candles/2026/11/26/fUSD.csv",
+      "sha256": "92fbf99af1f134fbc9e845dbb16e7e6e47922fdd84bbea9a3e96d2299a1aabf3",
+      "size": 3177
+    },
+    {
+      "relative_path": "data/local_public/market/funding_candles/2026/11/26/fUST.csv",
+      "sha256": "fd4007cfd66fdba21e882c33dd5fc39b2d33e548087c5b2d7a32d549ddd05080",
+      "size": 3135
+    },
+    {
+      "relative_path": "data/local_public/market/funding_candles/2026/11/27/fBTC.csv",
+      "sha256": "e3774a4a9146953ac8ef05bb9f6eb06727a2e57118de5b231a75b764954ece8d",
+      "size": 2684
+    },
+    {
+      "relative_path": "data/local_public/market/funding_candles/2026/11/27/fETH.csv",
+      "sha256": "399e5b3428d2c672c51e1cabfa736aaf22f022426fb3a7490dc2d0cb46cbeb24",
+      "size": 2852
+    },
+    {
+      "relative_path": "data/local_public/market/funding_candles/2026/11/27/fUSD.csv",
+      "sha256": "24819496d33697cf6c801f72b0e6b918859adb025f0e9ba39d4dff207079e76c",
+      "size": 3184
+    },
+    {
+      "relative_path": "data/local_public/market/funding_candles/2026/11/27/fUST.csv",
+      "sha256": "5b687d190a3b6a837a5f14aa5745ee481c21648059b59a7bae8ad0df09e66f18",
+      "size": 3174
+    },
+    {
+      "relative_path": "data/local_public/market/funding_candles/2026/11/28/fBTC.csv",
+      "sha256": "f737899b0b20e9b183a725d9acb89c678fd0296f5e6e6e37d2426226680a38b9",
+      "size": 2693
+    },
+    {
+      "relative_path": "data/local_public/market/funding_candles/2026/11/28/fETH.csv",
+      "sha256": "3b2e7eb3aed6129b47ee586fb5f83d73d6fb3fd4f49fc82060f941cbcace87c9",
+      "size": 2847
+    },
+    {
+      "relative_path": "data/local_public/market/funding_candles/2026/11/28/fUSD.csv",
+      "sha256": "ea110f4831bbb0b12f9db5b9d0dfec91df1418c8d36ecf7d06802faa6529dd46",
+      "size": 3204
+    },
+    {
+      "relative_path": "data/local_public/market/funding_candles/2026/11/28/fUST.csv",
+      "sha256": "fc5c71daf49cb7e63385aaa26c8391a76f05d118d4f61714084f90b3d2336106",
+      "size": 3172
+    },
+    {
+      "relative_path": "data/local_public/market/funding_candles/2026/11/29/fBTC.csv",
+      "sha256": "7be72c1a29299dfdca921f6088e4adbba05b6a1dd6b83d8d3fc236525bd54ddd",
+      "size": 2711
+    },
+    {
+      "relative_path": "data/local_public/market/funding_candles/2026/11/29/fETH.csv",
+      "sha256": "aab2424203c754812ca92cbd43c70dd95a91c11cd40ddeb4e2ab8600f81fa146",
+      "size": 2875
+    },
+    {
+      "relative_path": "data/local_public/market/funding_candles/2026/11/29/fUSD.csv",
+      "sha256": "597febe321f9979980e26a39ee2b6e690b146db5cd23fdf5203c0f27bd52a23f",
+      "size": 3162
+    },
+    {
+      "relative_path": "data/local_public/market/funding_candles/2026/11/29/fUST.csv",
+      "sha256": "3956b296239ec718165def38d04d6aa6ffca8b13e6c95ad9c08587845ccdfea8",
+      "size": 3170
+    },
+    {
+      "relative_path": "data/local_public/market/funding_candles/2026/11/30/fBTC.csv",
+      "sha256": "13d9731233c4f453deae86b50a6f8a798f2e6e19fa1b6b8def59df10ef9bd055",
+      "size": 287
+    },
+    {
+      "relative_path": "data/local_public/market/funding_candles/2026/11/30/fETH.csv",
+      "sha256": "63ca4cdeb09d540c43491e29f8d4504bc0db868bcfa1deea0780d12e1da639d2",
+      "size": 294
+    },
+    {
+      "relative_path": "data/local_public/market/funding_candles/2026/11/30/fUSD.csv",
+      "sha256": "6def77d411eb31f45849104f884bcbc0985c4ecd477b2459f0ae345f83bf34d5",
+      "size": 330
+    },
+    {
+      "relative_path": "data/local_public/market/funding_candles/2026/11/30/fUST.csv",
+      "sha256": "e5e93b755a30baea97e2b3dd0da484ae3fa04a15332775593fc172f0edf0c7ea",
+      "size": 322
     },
     {
       "relative_path": "data/local_public/market/funding_stats/2026/08/16/fBTC.csv",
@@ -3962,23 +4102,163 @@
     },
     {
       "relative_path": "data/local_public/market/funding_stats/2026/11/23/fBTC.csv",
-      "sha256": "94cc09f4c147e1597fbe2190eb7390db3219ddeef5b2b6d7173cc6e4a2e4aead",
-      "size": 678
+      "sha256": "7129d016212394cfb5fe67ba13b7a86fe9c6af08c82f28f449bd5d6aebc37511",
+      "size": 6910
     },
     {
       "relative_path": "data/local_public/market/funding_stats/2026/11/23/fETH.csv",
-      "sha256": "6b61ec735230ec739baf6c7b912d7ba03598a21f688c23589d4ac292069d0902",
-      "size": 716
+      "sha256": "7cea72666ec842fb5ebcda48839ae8addeb49c5e0ecb0d0ceb79742b180bf471",
+      "size": 7304
     },
     {
       "relative_path": "data/local_public/market/funding_stats/2026/11/23/fUSD.csv",
-      "sha256": "cadb180273ef32f3683522afb08fe96261ac5782bcf0d90a1590dcec572a79ea",
-      "size": 752
+      "sha256": "0cfea3a884ddce4333146bccaf2eefe91bb3ded5bcfca7f3bc1d0e0cff1a5f56",
+      "size": 7770
     },
     {
       "relative_path": "data/local_public/market/funding_stats/2026/11/23/fUST.csv",
-      "sha256": "8d807813ad43c9b9a2091a99af455da7d23afae58fa70cee7daf2ed873951a87",
-      "size": 746
+      "sha256": "6cf5b3c829ed2d68f9326beb1f89a2d4d93718c32fc87b26a65c372849ec2272",
+      "size": 7742
+    },
+    {
+      "relative_path": "data/local_public/market/funding_stats/2026/11/24/fBTC.csv",
+      "sha256": "02678f2af00c63af21b01b14ef291f8c4d65164870fe0e3515c0494afa58a77b",
+      "size": 6908
+    },
+    {
+      "relative_path": "data/local_public/market/funding_stats/2026/11/24/fETH.csv",
+      "sha256": "149aef8ced6610599861e5114825da56c0ce46c67f26a7309b040bf2b911a195",
+      "size": 7260
+    },
+    {
+      "relative_path": "data/local_public/market/funding_stats/2026/11/24/fUSD.csv",
+      "sha256": "990b60cf580e84fd905d9364359657df80004f8e7328a4f6d768ca381bfce718",
+      "size": 7770
+    },
+    {
+      "relative_path": "data/local_public/market/funding_stats/2026/11/24/fUST.csv",
+      "sha256": "3bda74e336ba35cecccace3ea6d29931b43b080b2300503744076789443f5a98",
+      "size": 7764
+    },
+    {
+      "relative_path": "data/local_public/market/funding_stats/2026/11/25/fBTC.csv",
+      "sha256": "1e028e9fea61e456d134773a397b25d5d68427eb52788ce27fedb2cbfd5b4d49",
+      "size": 6892
+    },
+    {
+      "relative_path": "data/local_public/market/funding_stats/2026/11/25/fETH.csv",
+      "sha256": "ee7bc6ddaf2793e580068a3e9271464011cd9bd1beddca72e25116cb5a0779a5",
+      "size": 7212
+    },
+    {
+      "relative_path": "data/local_public/market/funding_stats/2026/11/25/fUSD.csv",
+      "sha256": "68203ff257e22dabb6392f23ea7bad9774de408a57046ab74e0e399c46f2ba6a",
+      "size": 7782
+    },
+    {
+      "relative_path": "data/local_public/market/funding_stats/2026/11/25/fUST.csv",
+      "sha256": "c9237779255e1a61d55772cc8f3efce55457daa0beab6c93c7975168d0a4f0e7",
+      "size": 7790
+    },
+    {
+      "relative_path": "data/local_public/market/funding_stats/2026/11/26/fBTC.csv",
+      "sha256": "67dc74bf3482e92be78548d9cdc0ffc5b1cb260027a8e271b38689b18383aa6c",
+      "size": 6908
+    },
+    {
+      "relative_path": "data/local_public/market/funding_stats/2026/11/26/fETH.csv",
+      "sha256": "6d9fb846a5361863cffcffc25fc54410e16f7b55d687f4e86465a117296d5ad6",
+      "size": 7204
+    },
+    {
+      "relative_path": "data/local_public/market/funding_stats/2026/11/26/fUSD.csv",
+      "sha256": "ce82a9283a6765542ac68f0bf7a1825ce64d777c8b7a0c7bf94268d54bc8bb17",
+      "size": 7792
+    },
+    {
+      "relative_path": "data/local_public/market/funding_stats/2026/11/26/fUST.csv",
+      "sha256": "9749ce3f36262a21e5e264002fa7f8642b940e6ee82188e3aada82577d035c03",
+      "size": 7800
+    },
+    {
+      "relative_path": "data/local_public/market/funding_stats/2026/11/27/fBTC.csv",
+      "sha256": "deeb3d4dac11e71d6ac7d3132c45f523135a7679217dacbc0cebe8ba63d339d3",
+      "size": 6872
+    },
+    {
+      "relative_path": "data/local_public/market/funding_stats/2026/11/27/fETH.csv",
+      "sha256": "3e7d9d66b0699756e3f1a4283144a07c39529cde8761e6e4666860d95667078c",
+      "size": 7244
+    },
+    {
+      "relative_path": "data/local_public/market/funding_stats/2026/11/27/fUSD.csv",
+      "sha256": "742cf80090e2a00924f567cc8cb4e493daf43b6ddbc9edde0793a8cdcdab02bd",
+      "size": 7812
+    },
+    {
+      "relative_path": "data/local_public/market/funding_stats/2026/11/27/fUST.csv",
+      "sha256": "d0927191157005b4a08eacb418de3c23c3e624cac438c415a687dc67977e1d03",
+      "size": 7776
+    },
+    {
+      "relative_path": "data/local_public/market/funding_stats/2026/11/28/fBTC.csv",
+      "sha256": "8958b858f72abf207f41fb05e377d5328f85dfee1c964b69057be647fb4a5cc6",
+      "size": 6812
+    },
+    {
+      "relative_path": "data/local_public/market/funding_stats/2026/11/28/fETH.csv",
+      "sha256": "6ab4346de415b98dd6cea9009fe6c5bbbd9cd511ebaf559272b0375eca99a09e",
+      "size": 7242
+    },
+    {
+      "relative_path": "data/local_public/market/funding_stats/2026/11/28/fUSD.csv",
+      "sha256": "6e2a1ac2d838af83731e2d27a020056f85fd5e7c62e08e03c6b2f7dcb324c4d1",
+      "size": 7802
+    },
+    {
+      "relative_path": "data/local_public/market/funding_stats/2026/11/28/fUST.csv",
+      "sha256": "5182416f66b817c3a1d1e3496412089ba5e73e5d1056d5bcb02c21899d91e656",
+      "size": 7794
+    },
+    {
+      "relative_path": "data/local_public/market/funding_stats/2026/11/29/fBTC.csv",
+      "sha256": "0de0ff9a472be900debc24d5845ad180df96b1e4de98a1ab131728d71a83612f",
+      "size": 6868
+    },
+    {
+      "relative_path": "data/local_public/market/funding_stats/2026/11/29/fETH.csv",
+      "sha256": "d2f1b0b8847ad93adf742def2977ee31cca4345f50d0ead6e80036f19d14ca6f",
+      "size": 7234
+    },
+    {
+      "relative_path": "data/local_public/market/funding_stats/2026/11/29/fUSD.csv",
+      "sha256": "bf54beb822a1142857a530ffb1da48f2e49e4d205db326d651adaf079907edcd",
+      "size": 7808
+    },
+    {
+      "relative_path": "data/local_public/market/funding_stats/2026/11/29/fUST.csv",
+      "sha256": "42a97b2f9670f3cdea7ed8b9a10cff5e5eb5e4207d3a438043d51d7bb924ba27",
+      "size": 7776
+    },
+    {
+      "relative_path": "data/local_public/market/funding_stats/2026/11/30/fBTC.csv",
+      "sha256": "98fef7991c3819c707313fb0adad86d3006b06f4f6d8cfbca15ab9b677ca4636",
+      "size": 678
+    },
+    {
+      "relative_path": "data/local_public/market/funding_stats/2026/11/30/fETH.csv",
+      "sha256": "ca8ba1b61b00a9859a83dd4b0c4bfd6f8ce7b45de48d87886ec0dd7831ed78bc",
+      "size": 706
+    },
+    {
+      "relative_path": "data/local_public/market/funding_stats/2026/11/30/fUSD.csv",
+      "sha256": "a996d4bf60ccf46bc3dd2a14a643a4938fb1d51c4116b98589c9298f34426c78",
+      "size": 752
+    },
+    {
+      "relative_path": "data/local_public/market/funding_stats/2026/11/30/fUST.csv",
+      "sha256": "b328269c1a30179f87fc44cf8ce78ad0de73d4b2e6337b501b9843d98e8b6795",
+      "size": 754
     },
     {
       "relative_path": "data/local_public/market/prices/2026/08/16/tBTCUSD.csv",
@@ -4972,13 +5252,83 @@
     },
     {
       "relative_path": "data/local_public/market/prices/2026/11/23/tBTCUSD.csv",
-      "sha256": "08a633105287bd72ca4a84ff753db4b1f23d2482270957ee8bae2bf2217116c3",
-      "size": 329
+      "sha256": "712abe3e7c5d327575ba247b65b729ed87c6d9692e40cda48d00bef4f7a37d1b",
+      "size": 2858
     },
     {
       "relative_path": "data/local_public/market/prices/2026/11/23/tETHUSD.csv",
-      "sha256": "ef9b318d476f3fafecefd9c89b6f3e6c5748e9c7f251d11cbdc3c3359e2812d4",
-      "size": 337
+      "sha256": "a9058ce9116c8b6b75dadde90da4f46fcf032877ce108f47bdc3212eb82c90a8",
+      "size": 2961
+    },
+    {
+      "relative_path": "data/local_public/market/prices/2026/11/24/tBTCUSD.csv",
+      "sha256": "759480937577c671db9243573d7796e9746e4f2ea207e7205fbe9bc04a869148",
+      "size": 2912
+    },
+    {
+      "relative_path": "data/local_public/market/prices/2026/11/24/tETHUSD.csv",
+      "sha256": "c69e040fbae2b42a1879f27a91d536919f784ca44cb6338f29e596c5a511addd",
+      "size": 3027
+    },
+    {
+      "relative_path": "data/local_public/market/prices/2026/11/25/tBTCUSD.csv",
+      "sha256": "48e5b538dc7ca1aecae8d57acf53c8d35f0a489f31d9914f9786a2026641efd6",
+      "size": 2888
+    },
+    {
+      "relative_path": "data/local_public/market/prices/2026/11/25/tETHUSD.csv",
+      "sha256": "fa951dbfaff1634bea8c3424a5379b801ed4a0febcabfdd3f1a8e83b5a44ecd6",
+      "size": 3000
+    },
+    {
+      "relative_path": "data/local_public/market/prices/2026/11/26/tBTCUSD.csv",
+      "sha256": "1c28d6a1462f3482ac721e31f32ace174dffa262cf91968503fa7703cf4d22ae",
+      "size": 2860
+    },
+    {
+      "relative_path": "data/local_public/market/prices/2026/11/26/tETHUSD.csv",
+      "sha256": "80040161629fdb33d3884629cd68b031b67511e8f95f6b2f0b3142ab0fc03258",
+      "size": 2989
+    },
+    {
+      "relative_path": "data/local_public/market/prices/2026/11/27/tBTCUSD.csv",
+      "sha256": "49c4a37fc5ea9c7eda8ba6f651ad23b0309f5be88b828e1bde3d701324b7afeb",
+      "size": 2868
+    },
+    {
+      "relative_path": "data/local_public/market/prices/2026/11/27/tETHUSD.csv",
+      "sha256": "c56a2df9f02aae50967b1803dfba902af2ab5493dc129d24e4d32d5d4be66fb6",
+      "size": 2976
+    },
+    {
+      "relative_path": "data/local_public/market/prices/2026/11/28/tBTCUSD.csv",
+      "sha256": "c28854218fd6d205faa224bff2c7d0fba2ca55cff2aa074544bcc003af7ad092",
+      "size": 2898
+    },
+    {
+      "relative_path": "data/local_public/market/prices/2026/11/28/tETHUSD.csv",
+      "sha256": "ae4bee12fe31a052dc83b5e95d31c5ed355b535a8a795640a2d5f2dc83c08dd9",
+      "size": 3012
+    },
+    {
+      "relative_path": "data/local_public/market/prices/2026/11/29/tBTCUSD.csv",
+      "sha256": "f86fc9b130c75de9e62af5877d2042ca10305552b5dd0879edd9b2a70fd5cab5",
+      "size": 2861
+    },
+    {
+      "relative_path": "data/local_public/market/prices/2026/11/29/tETHUSD.csv",
+      "sha256": "4d2d9e1e40f02f2f54c2e37076677bb96a4f714b6e0fe7b12fa511f935f619cb",
+      "size": 2965
+    },
+    {
+      "relative_path": "data/local_public/market/prices/2026/11/30/tBTCUSD.csv",
+      "sha256": "4bc186b18503bbb8526fe9540c77f6e6e662bb175b4d864badbddf5e13203c4c",
+      "size": 327
+    },
+    {
+      "relative_path": "data/local_public/market/prices/2026/11/30/tETHUSD.csv",
+      "sha256": "0636afe7560c05a8074a1f319ee4f3f482bb24d683964ee8386e927db8550169",
+      "size": 340
     },
     {
       "relative_path": "data/local_public/market/ticker/2026/08/16/fBTC.csv",
@@ -6952,23 +7302,163 @@
     },
     {
       "relative_path": "data/local_public/market/ticker/2026/11/23/fBTC.csv",
-      "sha256": "a68ad162055aef3e22891ad0cb649d4cdc4e1aa8bbde75f4b72eb95df22b25ed",
-      "size": 488
+      "sha256": "f22f64b2acda73951d4f17e321c80b214ee8e90e7001d14d5514e5316eed1169",
+      "size": 4066
     },
     {
       "relative_path": "data/local_public/market/ticker/2026/11/23/fETH.csv",
-      "sha256": "c01e03bdc9e455531ea054d2466f393423a06a72d958380bf58c08de75fc45f0",
-      "size": 517
+      "sha256": "12ebf6f7fb743637c319b4a46f6926fef40c0dc6c7e263f797f5a9e6fe3f22a9",
+      "size": 4417
     },
     {
       "relative_path": "data/local_public/market/ticker/2026/11/23/fUSD.csv",
-      "sha256": "bd2e5e7c03aa506709e735b0e376c5d5dfb25b8af6627519f059cc6f8f8c5791",
-      "size": 640
+      "sha256": "3ed0934595c8f5a35bbcb3af9fcae13b817206c0f12292043237660b97ad782b",
+      "size": 5781
     },
     {
       "relative_path": "data/local_public/market/ticker/2026/11/23/fUST.csv",
-      "sha256": "a0c65846ab6824b467d877fbbf03d5e6d50f13663ed343384b5ee10aca6e8206",
-      "size": 621
+      "sha256": "2bfb61e94dec32a9875d7589b6504765c4aa94d08066b05f137b57dfd764fb0c",
+      "size": 5639
+    },
+    {
+      "relative_path": "data/local_public/market/ticker/2026/11/24/fBTC.csv",
+      "sha256": "46df2faa063788529b5ba8d59cd11784af3fa19f847002927b0c92e8a456ecff",
+      "size": 4051
+    },
+    {
+      "relative_path": "data/local_public/market/ticker/2026/11/24/fETH.csv",
+      "sha256": "e1e2b4e9aa82d50639674caff4dfb1ddac9c31c14e31aa6a4cceb7cb2a49bf2b",
+      "size": 4479
+    },
+    {
+      "relative_path": "data/local_public/market/ticker/2026/11/24/fUSD.csv",
+      "sha256": "a5880ce282aafa46e43739c3dfbe5be16993cace5f9505ecd8af854aab138a0d",
+      "size": 5822
+    },
+    {
+      "relative_path": "data/local_public/market/ticker/2026/11/24/fUST.csv",
+      "sha256": "e19c40920f43e735749036cad16a187ff497f45df52363451ddfa318e1da8d20",
+      "size": 5606
+    },
+    {
+      "relative_path": "data/local_public/market/ticker/2026/11/25/fBTC.csv",
+      "sha256": "317786f9e1be0b6728612b84a66049f05538720ef39b95beb186c6cc46213d32",
+      "size": 4028
+    },
+    {
+      "relative_path": "data/local_public/market/ticker/2026/11/25/fETH.csv",
+      "sha256": "66ff3b8807ecf129cb1c293b62ad0578cdb0546fbd5cf97388bc4700707eb93d",
+      "size": 4463
+    },
+    {
+      "relative_path": "data/local_public/market/ticker/2026/11/25/fUSD.csv",
+      "sha256": "52bfe9df17fe26cc43079f6bd7aba24039de500849ca65be402c4b9549679735",
+      "size": 5828
+    },
+    {
+      "relative_path": "data/local_public/market/ticker/2026/11/25/fUST.csv",
+      "sha256": "fc1515f05c2e9d58b3ecfd85557c1d22ac93ec0dd0955ed14aab1382b9cb03fb",
+      "size": 5429
+    },
+    {
+      "relative_path": "data/local_public/market/ticker/2026/11/26/fBTC.csv",
+      "sha256": "e73d0272469eaca2a4a9010edffb05a7278a2c96be17cf5391e1116cc5824338",
+      "size": 4046
+    },
+    {
+      "relative_path": "data/local_public/market/ticker/2026/11/26/fETH.csv",
+      "sha256": "72584f8baa7db20a720269184f9867cd1a105849ada205dd339f3d535cb12299",
+      "size": 4418
+    },
+    {
+      "relative_path": "data/local_public/market/ticker/2026/11/26/fUSD.csv",
+      "sha256": "58c01452609acf66ea17e35231f584ad690e7ae3f1620ca117e9f2c37f452ed6",
+      "size": 5623
+    },
+    {
+      "relative_path": "data/local_public/market/ticker/2026/11/26/fUST.csv",
+      "sha256": "16c5f876191935d1d89d4f62647a9c13ccd03275044e478a6fba2da146874895",
+      "size": 5382
+    },
+    {
+      "relative_path": "data/local_public/market/ticker/2026/11/27/fBTC.csv",
+      "sha256": "3c2903487939c90573c2e52cdace4478000e18eada46f2fcf3e743ad38bcc418",
+      "size": 4211
+    },
+    {
+      "relative_path": "data/local_public/market/ticker/2026/11/27/fETH.csv",
+      "sha256": "bbfb828870cb1137dd427754d869aa5254d800a95583a4d53e3977ad66ca0c14",
+      "size": 4399
+    },
+    {
+      "relative_path": "data/local_public/market/ticker/2026/11/27/fUSD.csv",
+      "sha256": "5c52f95e395ed401df657f1e821d85f57b52b8929053988c28829d353733966f",
+      "size": 5647
+    },
+    {
+      "relative_path": "data/local_public/market/ticker/2026/11/27/fUST.csv",
+      "sha256": "82a0f0a71a8c1881eab8c60c1af527e88eacf11b842d2c0b853de5150179d6eb",
+      "size": 5692
+    },
+    {
+      "relative_path": "data/local_public/market/ticker/2026/11/28/fBTC.csv",
+      "sha256": "5bfccf8a2f68837733f6eef73cef921f871993bbb3e1b17efbcb824e54d372d7",
+      "size": 4206
+    },
+    {
+      "relative_path": "data/local_public/market/ticker/2026/11/28/fETH.csv",
+      "sha256": "0b2d7cd61c0712b644cd1ce3fbdaf824aa7a6572795c7cd9ee2fee8cf221292c",
+      "size": 4339
+    },
+    {
+      "relative_path": "data/local_public/market/ticker/2026/11/28/fUSD.csv",
+      "sha256": "79375d2b092f2c33b13494ad46d17ba0626efc5f0065ac7fb6550687da873087",
+      "size": 5851
+    },
+    {
+      "relative_path": "data/local_public/market/ticker/2026/11/28/fUST.csv",
+      "sha256": "cebe6dae1c3799c84dacd963726650cf10a46d6f869c88dafd153331a6056545",
+      "size": 5645
+    },
+    {
+      "relative_path": "data/local_public/market/ticker/2026/11/29/fBTC.csv",
+      "sha256": "9b7b0f4a6a871a7dfb9a4d4b87a1f27915d3ac0b7bb7a683d97539f379748b94",
+      "size": 4096
+    },
+    {
+      "relative_path": "data/local_public/market/ticker/2026/11/29/fETH.csv",
+      "sha256": "73c3ebf789a1ab408752d521643dd32822126fbc73d6989f7b2933b423f4b2cc",
+      "size": 4409
+    },
+    {
+      "relative_path": "data/local_public/market/ticker/2026/11/29/fUSD.csv",
+      "sha256": "025f3a780f1ae6c21832bfd9e0197a8d1acf495228998082bddfe63363445ba3",
+      "size": 5538
+    },
+    {
+      "relative_path": "data/local_public/market/ticker/2026/11/29/fUST.csv",
+      "sha256": "af690ae1d7d770a53bf0ac302348525cb2f48d4b8b1a579c94029f98206f67d9",
+      "size": 5647
+    },
+    {
+      "relative_path": "data/local_public/market/ticker/2026/11/30/fBTC.csv",
+      "sha256": "19244be395f48faf115833afba44dd8b787bdfb7a7cdad8213929be2742984f7",
+      "size": 493
+    },
+    {
+      "relative_path": "data/local_public/market/ticker/2026/11/30/fETH.csv",
+      "sha256": "082c69168bb4cbac586929981819179f70f2ee4c874937c1dede4b1f5cc3a776",
+      "size": 518
+    },
+    {
+      "relative_path": "data/local_public/market/ticker/2026/11/30/fUSD.csv",
+      "sha256": "903b825b20776712838ef1aef135a9011d8e6ffd331cf903fd962864327317d9",
+      "size": 617
+    },
+    {
+      "relative_path": "data/local_public/market/ticker/2026/11/30/fUST.csv",
+      "sha256": "6b357299c04123fe11542d3b152a752586007f45549e233de4713bde6bbbef87",
+      "size": 626
     },
     {
       "relative_path": "data/local_public/metadata/separation_manifest.json",
@@ -8917,23 +9407,163 @@
     },
     {
       "relative_path": "data/local_public/raw/2026/11/23/fBTC.csv",
-      "sha256": "a61aa5e1fa4eee1390a0467855ec0a005a03b4f8cbea118aab702d35bf3f53ad",
-      "size": 5646
+      "sha256": "9050f2ea05d6a4ce374dfc1e6239a10530fb5df79aeb2ce366fc33d7b42726f7",
+      "size": 70727
     },
     {
       "relative_path": "data/local_public/raw/2026/11/23/fETH.csv",
-      "sha256": "a3577241beba8e493a4d90f80896d837bbfa75c813af4da92460ca6d465745a3",
-      "size": 5365
+      "sha256": "626cac6f27d908fbe83355d13fe59976cad2306e80a28453d3d24d394ef8fff5",
+      "size": 64118
     },
     {
       "relative_path": "data/local_public/raw/2026/11/23/fUSD.csv",
-      "sha256": "c851808be1a87a2894486ccee1196a3c9cb21f069959486be821c8d950f62f12",
-      "size": 11070
+      "sha256": "b68e4864a2af853d371baf7fa43138914b2dd76c7e73ce1887550ca7ccf1155c",
+      "size": 131902
     },
     {
       "relative_path": "data/local_public/raw/2026/11/23/fUST.csv",
-      "sha256": "bac8edf638d27c4bdf9140991b7af4fe34ba8a25d63a5e35a7238ac5f21cf045",
-      "size": 11050
+      "sha256": "5bff0cc9624289668222af8b05025d30a1c9ee7380a33792856b75eac608b732",
+      "size": 132898
+    },
+    {
+      "relative_path": "data/local_public/raw/2026/11/24/fBTC.csv",
+      "sha256": "f87d49b39cb88bd6dee0f071beff51fc1aa0dd2406086c915a2edea3cc8d59ee",
+      "size": 71999
+    },
+    {
+      "relative_path": "data/local_public/raw/2026/11/24/fETH.csv",
+      "sha256": "144c7983f536bf661fe9e194cbadc54abd90578587765909e737f37387bbb616",
+      "size": 66293
+    },
+    {
+      "relative_path": "data/local_public/raw/2026/11/24/fUSD.csv",
+      "sha256": "c540f7190df807c5f2fdacef5e7810c9f17ae6c2bf61a1add265d6e177b6f612",
+      "size": 131847
+    },
+    {
+      "relative_path": "data/local_public/raw/2026/11/24/fUST.csv",
+      "sha256": "44cc8cfb6cb98251db6963757123c0673a27569fa1e61d226f5b11275ed9bea2",
+      "size": 133351
+    },
+    {
+      "relative_path": "data/local_public/raw/2026/11/25/fBTC.csv",
+      "sha256": "d7cd56a25c7b152be9c68d2bc1f38ac2b9eb5c84a3a9fefdee06b90afba5b921",
+      "size": 71949
+    },
+    {
+      "relative_path": "data/local_public/raw/2026/11/25/fETH.csv",
+      "sha256": "abc7adf8d80e7c9ee8f18d259354eb502e75bd8bb05fc8a2bc89a0fea5116e72",
+      "size": 67904
+    },
+    {
+      "relative_path": "data/local_public/raw/2026/11/25/fUSD.csv",
+      "sha256": "7cf646f066c187c12b7d1c0b89a94b627967a581fcf621a57d8e4a8f594d605e",
+      "size": 132293
+    },
+    {
+      "relative_path": "data/local_public/raw/2026/11/25/fUST.csv",
+      "sha256": "f5e3474225decef005eceb048506f961a700fe7710b5213a9a1a668d1160988b",
+      "size": 133221
+    },
+    {
+      "relative_path": "data/local_public/raw/2026/11/26/fBTC.csv",
+      "sha256": "3e1f0f83c0826ca08c0ec801cf168c621e470eb41cad9b10aad7295eca4b809e",
+      "size": 73262
+    },
+    {
+      "relative_path": "data/local_public/raw/2026/11/26/fETH.csv",
+      "sha256": "2e51c9b553c89eef7c0d5e372a66c2084235654d12535d0db790587ccead2816",
+      "size": 70154
+    },
+    {
+      "relative_path": "data/local_public/raw/2026/11/26/fUSD.csv",
+      "sha256": "1ca55e84109c8f16efa776ba16f838b276e258c07b797d066e11f2b9d7bdf682",
+      "size": 132083
+    },
+    {
+      "relative_path": "data/local_public/raw/2026/11/26/fUST.csv",
+      "sha256": "387f23c6389b56dc2331ba384e1cc0b035ffa54742efb4fcab991d6ac615cb73",
+      "size": 133103
+    },
+    {
+      "relative_path": "data/local_public/raw/2026/11/27/fBTC.csv",
+      "sha256": "5b70309a8e38f0b553c931a043d93daa46763a075a9d02cd6b80a44766ff891d",
+      "size": 74077
+    },
+    {
+      "relative_path": "data/local_public/raw/2026/11/27/fETH.csv",
+      "sha256": "fb9cb0eb838adffdf0c14faeac7ce273249994f8967cf4ba03f7b97b9bb1b891",
+      "size": 70077
+    },
+    {
+      "relative_path": "data/local_public/raw/2026/11/27/fUSD.csv",
+      "sha256": "5acdad6a4e205ad46b58f5b99d2d20a3ca142d4857685fef8f0c60c585b76afa",
+      "size": 132096
+    },
+    {
+      "relative_path": "data/local_public/raw/2026/11/27/fUST.csv",
+      "sha256": "2e0330e97ca54ab1eda1483449b0d6d5cd0b447129d3262bc096aa3a8cbdf0e4",
+      "size": 132632
+    },
+    {
+      "relative_path": "data/local_public/raw/2026/11/28/fBTC.csv",
+      "sha256": "21bdb763f9387cf4c5423e55c1a35c075e2f1d36d8db3650925e22d3b83a7b74",
+      "size": 74633
+    },
+    {
+      "relative_path": "data/local_public/raw/2026/11/28/fETH.csv",
+      "sha256": "c0341011faa816c88bcba5bdb2eb3303d09dd9680ce3dee1d45f9d213e7aa87f",
+      "size": 69905
+    },
+    {
+      "relative_path": "data/local_public/raw/2026/11/28/fUSD.csv",
+      "sha256": "ba09abb5dd071765ec21053befb3bb815713cf6c54145b0a078c7ffde10e88c2",
+      "size": 132736
+    },
+    {
+      "relative_path": "data/local_public/raw/2026/11/28/fUST.csv",
+      "sha256": "91c93cbfabb91813919adf7d5bb42bec6517b9f83d3ad5d51cbf0d04d3487c68",
+      "size": 132642
+    },
+    {
+      "relative_path": "data/local_public/raw/2026/11/29/fBTC.csv",
+      "sha256": "ebfb9f9d38115a9cdbca1167463e71237c1f85414fa52d6cd17dac775704c02b",
+      "size": 71880
+    },
+    {
+      "relative_path": "data/local_public/raw/2026/11/29/fETH.csv",
+      "sha256": "d29c5a028e9b29f1790ae64de5270930d6c7d5bf59f532c153fa30d386732feb",
+      "size": 70516
+    },
+    {
+      "relative_path": "data/local_public/raw/2026/11/29/fUSD.csv",
+      "sha256": "d9087893d5fe95098a61b15e500f61ca979c7ca6116337df45f5d42c4a589143",
+      "size": 132410
+    },
+    {
+      "relative_path": "data/local_public/raw/2026/11/29/fUST.csv",
+      "sha256": "8aa267717c384097303cb0ba241ba202b2ec6865b747b4b6d788bfd42e53d73f",
+      "size": 133406
+    },
+    {
+      "relative_path": "data/local_public/raw/2026/11/30/fBTC.csv",
+      "sha256": "8145293ce320127240b3f87d9447bb44422e557f0416751eb088d570b0d437cd",
+      "size": 6090
+    },
+    {
+      "relative_path": "data/local_public/raw/2026/11/30/fETH.csv",
+      "sha256": "2a26c3e08cd027c4f25dd3fdf39820003b3da1754b758dab69d9dad820d7aabf",
+      "size": 5882
+    },
+    {
+      "relative_path": "data/local_public/raw/2026/11/30/fUSD.csv",
+      "sha256": "fb63bab5cd99e3c1115b6ee59e8d5a6a890b94f6bc0e8ecf4e029be2d99bb0b5",
+      "size": 11153
+    },
+    {
+      "relative_path": "data/local_public/raw/2026/11/30/fUST.csv",
+      "sha256": "0b5de7f85dd43aef778e96b5c404c240a9f2054b54cec2468f0505907fd9bfad",
+      "size": 11121
     }
   ],
   "schema_version": "local-public-git-sync-v1"

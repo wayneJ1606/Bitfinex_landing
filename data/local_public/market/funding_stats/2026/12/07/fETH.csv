@@ -1,0 +1,3 @@
+collected_at,market,mts,frr,avg_period,funding_amount,funding_amount_used,funding_below_threshold,payload_json
+2026-12-07T00:47:03.396509+00:00,fETH,1796601900000,5.31e-06,54.05,16426.89816941,12220.87775619,6879.05032331,"[1796601900000, null, null, 5.31e-06, 54.05, null, null, 16426.89816941, 12220.87775619, null, null, 6879.05032331, null, null, null, null, null, null, null, null, null, null, null, null]"
+2026-12-07T01:47:04.713597+00:00,fETH,1796605500000,5.31e-06,53.41,16421.13060042,12216.51349765,6807.91908312,"[1796605500000, null, null, 5.31e-06, 53.41, null, null, 16421.13060042, 12216.51349765, null, null, 6807.91908312, null, null, null, null, null, null, null, null, null, null, null, null]"

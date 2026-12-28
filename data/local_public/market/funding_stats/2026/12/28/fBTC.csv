@@ -1,0 +1,3 @@
+collected_at,market,mts,frr,avg_period,funding_amount,funding_amount_used,funding_below_threshold,payload_json
+2026-12-28T00:47:04.802827+00:00,fBTC,1798416300000,0,65.09,831.61638948,831.61297702,2066.55078963,"[1798416300000, null, null, 0, 65.09, null, null, 831.61638948, 831.61297702, null, null, 2066.55078963, null, null, null, null, null, null, null, null, null, null, null, null]"
+2026-12-28T01:47:03.601310+00:00,fBTC,1798419900000,0,64.69,835.11151106,835.1080986,2065.39342803,"[1798419900000, null, null, 0, 64.69, null, null, 835.11151106, 835.1080986, null, null, 2065.39342803, null, null, null, null, null, null, null, null, null, null, null, null]"

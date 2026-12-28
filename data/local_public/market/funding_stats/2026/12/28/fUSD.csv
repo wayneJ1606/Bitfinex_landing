@@ -1,0 +1,3 @@
+collected_at,market,mts,frr,avg_period,funding_amount,funding_amount_used,funding_below_threshold,payload_json
+2026-12-28T00:47:04.802827+00:00,fUSD,1798416300000,1.18e-06,92.5,6329514428.646034,6328743070.106479,129331252.90802018,"[1798416300000, null, null, 1.18e-06, 92.5, null, null, 6329514428.646034, 6328743070.106479, null, null, 129331252.90802018, null, null, null, null, null, null, null, null, null, null, null, null]"
+2026-12-28T01:47:03.601310+00:00,fUSD,1798419900000,1.18e-06,92.37,6329320886.306227,6328137251.225825,132081946.7737365,"[1798419900000, null, null, 1.18e-06, 92.37, null, null, 6329320886.306227, 6328137251.225825, null, null, 132081946.7737365, null, null, null, null, null, null, null, null, null, null, null, null]"
